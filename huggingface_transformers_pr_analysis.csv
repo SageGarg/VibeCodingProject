@@ -1,0 +1,7 @@
+category,pr_number,title,merged_at,state,html_url,author,comments,review_comments,commits,changed_files,additions,deletions,total_churn,modified_files,added_files,removed_files,renamed_files,test_files_changed,python_files_changed,touches_tests,avg_cc_delta,cc_files_checked
+bug_fix,44465,[timesfm2_5] fix loss scaling,2026-03-05T14:43:55Z,closed,https://github.com/huggingface/transformers/pull/44465,kashif,3,0,2,2,20,14,34,2,0,0,0,0,2,False,0.0,2
+bug_fix,43675,make sure hub errors are surfaced,2026-02-02T12:40:47Z,closed,https://github.com/huggingface/transformers/pull/43675,tarekziade,2,0,5,2,20,24,44,2,0,0,0,1,2,True,-0.005813953488372103,2
+bug_fix,42444,[Trainer] use output.loss when using liger-kernel,2025-11-28T11:00:33Z,closed,https://github.com/huggingface/transformers/pull/42444,kashif,6,3,6,1,8,11,19,1,0,0,0,0,1,False,0.0,1
+feature,29495,Set `inputs` as kwarg in `TextClassificationPipeline`,2024-03-07T20:43:58Z,closed,https://github.com/huggingface/transformers/pull/29495,alvarobartt,3,5,4,1,5,4,9,1,0,0,0,0,1,False,0.0,1
+feature,44381,Add MLU bf16 support to is_torch_bf16_gpu_available,2026-03-06T14:34:30Z,closed,https://github.com/huggingface/transformers/pull/44381,carcel-yu,0,0,3,1,2,0,2,1,0,0,0,0,1,False,0.005319148936170137,1
+feature,43912,[fix][wip] GlmMoeDsa: try implement DSA,2026-02-16T18:06:03Z,closed,https://github.com/huggingface/transformers/pull/43912,JaredforReal,6,18,27,5,790,348,1138,5,0,0,0,1,5,True,-0.041991341991342024,5
