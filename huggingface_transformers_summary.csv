@@ -1,3 +1,3 @@
-category,changed_files,additions,deletions,total_churn,modified_files,added_files,test_files_changed,avg_cc_delta
-bug_fix,1.67,16.0,16.33,32.33,1.67,0.0,0.33,-0.0
-feature,2.33,265.67,117.33,383.0,2.33,0.0,0.33,-0.01
+category,changed_files,additions,deletions,total_churn,test_files_changed,commit_count,avg_msg_length,conventional_commits_pct,patch_lines_added,patch_lines_removed,functions_added,functions_removed,py_functions_added,py_functions_removed,classes_added,py_classes_added
+bug_fix,4.3,165.7,25.0,190.7,1.0,6.2,30.49,0.0,165.7,25.0,4.1,0.4,4.1,0.4,1.1,1.1
+feature,8.3,822.5,174.5,997.0,1.4,18.0,29.4,8.64,724.4,107.0,23.0,2.3,23.0,2.3,5.1,5.1
